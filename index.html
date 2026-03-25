@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>炫酷贪吃鱼 - Cool Greedy Fish</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- UI 叠加层 -->
+        <div id="ui-layer">
+            <div class="stats">
+                <div class="stat-item">得分: <span id="score">0</span></div>
+                <div class="stat-item">速度: <span id="speed">1.0</span>x</div>
+                <div class="stat-item">
+                    体力: 
+                    <div class="energy-bar-container">
+                        <div id="energy-bar"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 开始界面 -->
+            <div id="start-screen" class="overlay">
+                <h1>炫酷贪吃鱼</h1>
+                <p>躲避障碍，捕食发光小鱼</p>
+                <div class="controls-hint">
+                    <p>鼠标移动/手指滑动 控制方向</p>
+                    <p>空格键/长按屏幕 冲刺 (消耗体力)</p>
+                </div>
+                <button id="start-btn">开始游戏</button>
+            </div>
+
+            <!-- 结束界面 -->
+            <div id="game-over-screen" class="overlay hidden">
+                <h1>游戏结束</h1>
+                <p>最终得分: <span id="final-score">0</span></p>
+                <button id="restart-btn">重新开始</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
